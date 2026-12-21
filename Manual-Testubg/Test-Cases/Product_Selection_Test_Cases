@@ -1,0 +1,21 @@
+# Product Selection – Test Cases
+
+| TC ID | Test Scenario | Expected Result | Status |
+|---|---|---|---|
+| PSN_001 | Select a product from the product listing page | Selected product should open successfully | Not Executed |
+| PSN_002 | Verify product name | Correct product name should be displayed | Not Executed |
+| PSN_003 | Verify product image | Correct product image should be displayed | Not Executed |
+| PSN_004 | Verify product price | Correct product price should be displayed | Not Executed |
+| PSN_005 | Verify product description | Product description should be displayed correctly | Not Executed |
+| PSN_006 | Select a product with multiple sizes | Available sizes should be displayed | Not Executed |
+| PSN_007 | Select a product with multiple colors | Available colors should be displayed | Not Executed |
+| PSN_008 | Select an unavailable product | Out-of-stock status should be displayed | Not Executed |
+| PSN_009 | Click the Add to Cart button without selecting required options | Validation message should be displayed | Not Executed |
+| PSN_010 | Navigate back to the product listing page | Product listing should be displayed correctly | Not Executed |
+
+## Test Execution Summary
+
+- Total Test Cases: 10
+- Passed: 0
+- Failed: 0
+- Not Executed: 10
