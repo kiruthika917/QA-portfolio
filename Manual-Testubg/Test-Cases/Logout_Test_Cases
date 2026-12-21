@@ -1,0 +1,19 @@
+# Logout Functionality – Test Cases
+
+| TC ID | Test Scenario | Expected Result | Status |
+|---|---|---|---|
+| LO_001 | Click the Logout button | User should be logged out successfully | Not Executed |
+| LO_002 | Verify redirection after logout | User should be redirected to the Login page | Not Executed |
+| LO_003 | Click browser Back button after logout | User should not access protected pages | Not Executed |
+| LO_004 | Access dashboard URL after logout | User should be redirected to the Login page | Not Executed |
+| LO_005 | Verify session termination | User session should be terminated securely | Not Executed |
+| LO_006 | Login again after logout | User should be able to log in with valid credentials | Not Executed |
+| LO_007 | Refresh the page after logout | User should remain logged out | Not Executed |
+| LO_008 | Verify logout confirmation message | Appropriate confirmation message should be displayed | Not Executed |
+
+## Test Execution Summary
+
+- Total Test Cases: 8
+- Passed: 0
+- Failed: 0
+- Not Executed: 8
