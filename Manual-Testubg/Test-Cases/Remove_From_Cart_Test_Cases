@@ -1,0 +1,21 @@
+# Remove from Cart – Test Cases
+
+| TC ID | Test Scenario | Expected Result | Status |
+|---|---|---|---|
+| RC_001 | Remove a product from the cart | Selected product should be removed successfully | Not Executed |
+| RC_002 | Remove one product when multiple products exist | Only the selected product should be removed | Not Executed |
+| RC_003 | Remove the last product from the cart | Cart should display an empty cart message | Not Executed |
+| RC_004 | Verify cart count after removing a product | Cart count should decrease correctly | Not Executed |
+| RC_005 | Verify cart total after removing a product | Cart total should be recalculated correctly | Not Executed |
+| RC_006 | Refresh the cart page after removing a product | Removed product should not reappear | Not Executed |
+| RC_007 | Remove a product using the Remove button | Product should be removed successfully | Not Executed |
+| RC_008 | Cancel the removal confirmation, if available | Product should remain in the cart | Not Executed |
+| RC_009 | Remove multiple products one by one | All selected products should be removed | Not Executed |
+| RC_010 | Verify cart after removing all products | Empty cart state should be displayed correctly | Not Executed |
+
+## Test Execution Summary
+
+- Total Test Cases: 10
+- Passed: 0
+- Failed: 0
+- Not Executed: 10
