@@ -1,0 +1,21 @@
+# Payment – Test Cases
+
+| TC ID | Test Scenario | Expected Result | Status |
+|---|---|---|---|
+| PAY_001 | Complete payment using valid card details | Payment should be successful | Not Executed |
+| PAY_002 | Enter an invalid card number | Card validation error should appear | Not Executed |
+| PAY_003 | Enter an expired card | Expiry validation message should appear | Not Executed |
+| PAY_004 | Enter an invalid CVV | CVV validation message should appear | Not Executed |
+| PAY_005 | Submit payment with empty required fields | Required field validation should appear | Not Executed |
+| PAY_006 | Verify payment amount | Correct order total should be displayed | Not Executed |
+| PAY_007 | Cancel payment before confirmation | Payment should be cancelled safely | Not Executed |
+| PAY_008 | Simulate a failed payment | Appropriate payment failure message should appear | Not Executed |
+| PAY_009 | Click Pay button multiple times | Duplicate payment should not be processed | Not Executed |
+| PAY_010 | Complete payment successfully | User should be redirected to the order confirmation page | Not Executed |
+
+## Test Execution Summary
+
+- Total Test Cases: 10
+- Passed: 0
+- Failed: 0
+- Not Executed: 10
