@@ -1,0 +1,21 @@
+# Add to Cart – Test Cases
+
+| TC ID | Test Scenario | Expected Result | Status |
+|---|---|---|---|
+| ATC_001 | Add a valid product to the cart | Product should be added successfully | Not Executed |
+| ATC_002 | Add a product without selecting required size | Validation message should be displayed | Not Executed |
+| ATC_003 | Add a product without selecting required color | Validation message should be displayed | Not Executed |
+| ATC_004 | Add multiple quantities of the same product | Selected quantity should be added correctly | Not Executed |
+| ATC_005 | Add different products to the cart | All selected products should appear in the cart | Not Executed |
+| ATC_006 | Verify cart count after adding a product | Cart count should increase correctly | Not Executed |
+| ATC_007 | Add an out-of-stock product | Product should not be added to the cart | Not Executed |
+| ATC_008 | Add the same product multiple times | Cart should update the quantity or show separate entries as designed | Not Executed |
+| ATC_009 | Verify product price in the cart | Correct product price should be displayed | Not Executed |
+| ATC_010 | Open the cart after adding a product | Added product details should be displayed correctly | Not Executed |
+
+## Test Execution Summary
+
+- Total Test Cases: 10
+- Passed: 0
+- Failed: 0
+- Not Executed: 10
