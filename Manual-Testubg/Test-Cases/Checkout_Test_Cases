@@ -1,0 +1,21 @@
+# Checkout – Test Cases
+
+| TC ID | Test Scenario | Expected Result | Status |
+|---|---|---|---|
+| CH_001 | Proceed to checkout with products in cart | User should navigate to the checkout page | Not Executed |
+| CH_002 | Proceed to checkout with an empty cart | Checkout should be restricted or an appropriate message displayed | Not Executed |
+| CH_003 | Verify checkout page product details | Correct product names, quantities and prices should be displayed | Not Executed |
+| CH_004 | Enter valid customer details | Details should be accepted successfully | Not Executed |
+| CH_005 | Submit checkout form with empty required fields | Required field validation should appear | Not Executed |
+| CH_006 | Enter an invalid email address | Email validation message should appear | Not Executed |
+| CH_007 | Enter an invalid phone number | Phone number validation should appear | Not Executed |
+| CH_008 | Enter a valid shipping address | Address should be accepted successfully | Not Executed |
+| CH_009 | Verify order subtotal, shipping fee and total | All amounts should be calculated correctly | Not Executed |
+| CH_010 | Continue after completing all required checkout details | User should proceed to the payment page | Not Executed |
+
+## Test Execution Summary
+
+- Total Test Cases: 10
+- Passed: 0
+- Failed: 0
+- Not Executed: 10
