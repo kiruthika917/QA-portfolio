@@ -1,0 +1,24 @@
+
+
+
+## 2. Registration Functionality – Test Cases
+
+| Test Case ID | Test Scenario | Expected Result |
+|---|---|---|
+| TC_REG_001 | Register with valid details | User should register successfully |
+| TC_REG_002 | Register with an existing email | Duplicate email error should appear |
+| TC_REG_003 | Register with invalid email format | Email validation should appear |
+| TC_REG_004 | Submit with empty mandatory fields | Required field validation should appear |
+| TC_REG_005 | Enter weak password | Password validation should appear |
+| TC_REG_006 | Enter mismatched confirm password | Password mismatch error should appear |
+| TC_REG_007 | Verify password masking | Password should be hidden |
+| TC_REG_008 | Verify email verification | Verification email should be sent |
+| TC_REG_009 | Register with valid mobile number | Registration should proceed successfully |
+| TC_REG_010 | Verify Terms and Conditions checkbox | User should accept terms before registration |
+
+### Test Execution Summary
+
+- Total Test Cases: 10
+- Passed: Not Executed
+- Failed: Not Executed
+- Blocked: Not Executed
