@@ -1,0 +1,21 @@
+# Order Confirmation – Test Cases
+
+| TC ID | Test Scenario | Expected Result | Status |
+|---|---|---|---|
+| OC_001 | Verify order confirmation after successful payment | Order confirmation message should be displayed | Not Executed |
+| OC_002 | Verify order ID generation | A unique order ID should be generated | Not Executed |
+| OC_003 | Verify order details | Correct product names and quantities should be displayed | Not Executed |
+| OC_004 | Verify total order amount | Correct final amount should be displayed | Not Executed |
+| OC_005 | Verify shipping address | Correct delivery address should be displayed | Not Executed |
+| OC_006 | Verify payment status | Payment status should be displayed correctly | Not Executed |
+| OC_007 | Refresh the confirmation page | Duplicate order should not be created | Not Executed |
+| OC_008 | Verify order confirmation email | Confirmation email should be sent, if supported | Not Executed |
+| OC_009 | Navigate to My Orders page | Newly placed order should appear in order history | Not Executed |
+| OC_010 | Click Continue Shopping | User should navigate to the product listing page | Not Executed |
+
+## Test Execution Summary
+
+- Total Test Cases: 10
+- Passed: 0
+- Failed: 0
+- Not Executed: 10
