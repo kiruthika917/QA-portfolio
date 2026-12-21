@@ -1,0 +1,21 @@
+# Product Search – Test Cases
+
+| TC ID | Test Scenario | Expected Result | Status |
+|---|---|---|---|
+| PS_001 | Search using a valid product name | Matching products should be displayed | Not Executed |
+| PS_002 | Search using a partial product name | Relevant products should be displayed | Not Executed |
+| PS_003 | Search using an invalid product name | No results message should be displayed | Not Executed |
+| PS_004 | Search with an empty search field | Appropriate validation or default product listing should appear | Not Executed |
+| PS_005 | Search using numbers and special characters | Application should handle the input correctly | Not Executed |
+| PS_006 | Search using uppercase letters | Matching products should be displayed | Not Executed |
+| PS_007 | Search using lowercase letters | Matching products should be displayed | Not Executed |
+| PS_008 | Click the Search button | Search results should be displayed | Not Executed |
+| PS_009 | Press Enter after entering a product name | Search should be triggered | Not Executed |
+| PS_010 | Verify product details in search results | Product name, image and price should be displayed correctly | Not Executed |
+
+## Test Execution Summary
+
+- Total Test Cases: 10
+- Passed: 0
+- Failed: 0
+- Not Executed: 10
