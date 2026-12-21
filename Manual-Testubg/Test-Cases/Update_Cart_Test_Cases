@@ -1,0 +1,21 @@
+# Update Cart – Test Cases
+
+| TC ID | Test Scenario | Expected Result | Status |
+|---|---|---|---|
+| UC_001 | Increase product quantity in cart | Product quantity should increase correctly | Not Executed |
+| UC_002 | Decrease product quantity in cart | Product quantity should decrease correctly | Not Executed |
+| UC_003 | Update quantity to zero | Product should be removed or validation should appear as designed | Not Executed |
+| UC_004 | Enter a quantity greater than available stock | Appropriate stock validation message should appear | Not Executed |
+| UC_005 | Enter a negative quantity | Negative quantity should not be accepted | Not Executed |
+| UC_006 | Enter letters in the quantity field | Only valid numeric input should be accepted | Not Executed |
+| UC_007 | Update quantity and verify subtotal | Subtotal should be recalculated correctly | Not Executed |
+| UC_008 | Update quantity and verify cart total | Cart total should be recalculated correctly | Not Executed |
+| UC_009 | Update multiple product quantities | All product quantities should update correctly | Not Executed |
+| UC_010 | Refresh the cart page after updating quantity | Updated quantity should remain as designed | Not Executed |
+
+## Test Execution Summary
+
+- Total Test Cases: 10
+- Passed: 0
+- Failed: 0
+- Not Executed: 10
